@@ -211,10 +211,29 @@ body {
 }
 
 .item_list{
-  background-color:aqua;
+  background-color: chocolate;
   min-width:100px;
   min-height:100px;
   margin:1rem;
+  border-radius: 1rem;
+  border-style: none;
+  padding-top: 0;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-bottom: 0.3rem;
+  font-size: 0.7rem;
+  font-family: "Coming Soon", cursive;
+  text-align: center;
+}
+.item_list h1{
+  font-size: 0.9 rem;
+  text-align: center;
+}
+
+.item_list ul{
+  list-style:none;
+  text-align: left;      /* Keeps bullets and text aligned with each other */
+
 }
 
 .item_description{
