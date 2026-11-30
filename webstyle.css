@@ -189,15 +189,16 @@ body {
 
 /*Work on menu items now*/
 
-.section_controller{
-  
-}
-
 .item_controller{
   display:flex;
   flex-direction:row;
   width: 90%;
   border: 1rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  background-color: #9999A1;
+  margin: 1rem;
+
 
 }
 
@@ -257,7 +258,6 @@ body {
   text-align: left;
   background-color:#E6E6E9;
   height: auto;
-
   border-radius: 1rem;
   margin: 1rem;
   padding-left: 0.7rem; 
@@ -267,3 +267,5 @@ body {
   font-size: clamp(1rem, 1.2vw, 3rem);
   font-family: 'Coming Soon', cursive;
 }
+
+/*Do names of burger and do loactions*/
