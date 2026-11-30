@@ -89,7 +89,7 @@ body {
 }
 
 /*Section: About*/
-#section_controller{
+#about_section_controller{
   display:flex;
   flex-direction:row;
   background-color: #9999A1;
@@ -121,9 +121,11 @@ body {
   background-color: #F4F4F6; 
   border-radius: 1rem;
   margin: 1rem;
-  padding:1rem; 
+  padding-left: 0.7rem; 
+  padding-right: 0.7rem; 
+  padding-top: 0.7rem; 
   text-align: center;
-  font-size: clamp(1.5rem, 2rem, 3rem);
+  font-size: clamp(1rem, 2vw, 3rem);
   font-family: 'Allura', cursive;
 
 }
@@ -187,6 +189,10 @@ body {
 
 /*Work on menu items now*/
 
+.section_controller{
+  
+}
+
 .item_controller{
   display:flex;
   flex-direction:row;
@@ -197,48 +203,67 @@ body {
 
 .item_picture{
   background-color:#F4F4F6;
-  min-width:100px;
-  min-height:100px;
+  height: 30vh;
+  width: 30vw;
+  box-sizing: border-box;
   margin:1rem;
   border-radius: 1rem;
 }
 
 .item_picture img{
+  display: block;
+  height: 30vh;
+  width: 30vw;
   object-fit: contain;
-  width:20vw;
-  height: 20vh;
   border-radius: 1rem;
 }
 
 .item_list{
-  background-color: chocolate;
-  min-width:100px;
-  min-height:100px;
+  background-color: #F4F4F6;
+  flex: 0 0 15vw; /*means don’t grow, don’t shrink, and use 30vw as the base width.*/
+  height: 20vh;
+  max-height: none;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: auto;
   margin:1rem;
   border-radius: 1rem;
   border-style: none;
   padding-top: 0;
-  padding-left: 1rem;
-  padding-right: 1rem;
-  padding-bottom: 0.3rem;
-  font-size: 0.7rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-size: clamp(0.6rem, 0.9vw, 0.8rem);
   font-family: "Coming Soon", cursive;
   text-align: center;
 }
 .item_list h1{
-  font-size: 0.9 rem;
   text-align: center;
 }
 
 .item_list ul{
-  list-style:none;
-  text-align: left;      /* Keeps bullets and text aligned with each other */
-
+  width: 90%;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  text-align: left;
 }
 
 .item_description{
-  background-color:aqua;
-  min-width:100px;
-  min-height:100px;
-  margin:1rem;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  background-color:#E6E6E9;
+  height: auto;
+
+  border-radius: 1rem;
+  margin: 1rem;
+  padding-left: 0.7rem; 
+  padding-right: 0.7rem; 
+  padding-top: 0.7rem; 
+  padding-bottom: 0.7rem; 
+  font-size: clamp(1rem, 1.2vw, 3rem);
+  font-family: 'Coming Soon', cursive;
 }
